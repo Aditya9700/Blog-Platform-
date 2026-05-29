@@ -1,22 +1,24 @@
-# 🖋️ Blogify — Modern Blogging Platform Frontend
+# 🖋️ Blogify — Modern Blogging Platform 
+
+Live Link : https://blog-platform-three-gamma.vercel.app/
 
 Blogify is a stunning, high-performance, dark-themed frontend for a full-stack blogging platform. Built with **React**, **Vite**, **React Router**, **Tailwind CSS**, and **Context API**, it features a modern glassmorphism design system, responsive user interfaces, and mock data operations.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🌑 **Dark Theme by Default** — A premium, immersive color palette with vibrant background glowing orbs.
-- 🧪 **Glassmorphism UI** — Soft frosted backdrops, subtle card borders, and sleek transitions.
-- 📱 **Fully Responsive** — Beautiful, fluid experience tailored for desktop, tablet, and mobile browsers (with dynamic mobile drawer).
-- 🔍 **Interactive Search & Filter** — Instant filtering of posts by title, excerpt, or category.
-- 🔐 **Authentication State** — Simulated login, registration, and automatic demo account access powered by Context API.
-- ✍️ **Post & Comment Management** — Complete CRUD capability for posts (create, read, edit, delete), dynamic comment section, and like reactions.
-- 💀 **Skeletons & Transitions** — Built-in shimmering skeleton loading placeholders and clean micro-animations.
+-  **Dark Theme by Default** — A premium, immersive color palette with vibrant background glowing orbs.
+-  **Glassmorphism UI** — Soft frosted backdrops, subtle card borders, and sleek transitions.
+-  **Fully Responsive** — Beautiful, fluid experience tailored for desktop, tablet, and mobile browsers (with dynamic mobile drawer).
+-  **Interactive Search & Filter** — Instant filtering of posts by title, excerpt, or category.
+-  **Authentication State** — Simulated login, registration, and automatic demo account access powered by Context API.
+-  **Post & Comment Management** — Complete CRUD capability for posts (create, read, edit, delete), dynamic comment section, and like reactions.
+-  **Skeletons & Transitions** — Built-in shimmering skeleton loading placeholders and clean micro-animations.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework:** React 19 + Vite 8
 - **Styling:** Tailwind CSS v4 (Vite Plugin)
@@ -26,7 +28,7 @@ Blogify is a stunning, high-performance, dark-themed frontend for a full-stack b
 
 ---
 
-## 📂 File Structure
+##  File Structure
 
 ```
 src/
@@ -55,7 +57,7 @@ src/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 Follow these steps to run the application locally on your machine:
 
@@ -77,7 +79,7 @@ npm run build
 
 ---
 
-## 👥 Demo Credentials
+##  Demo Credentials
 
 For quick testing without creating a new account:
 - **Email:** `alex@example.com`
