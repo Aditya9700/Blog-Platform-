@@ -1,4 +1,4 @@
-# 🖋️ Blogify — Modern Blogging Platform 
+#  Blogify — Modern Blogging Platform 
 
 Live Link : https://blog-platform-three-gamma.vercel.app/
 
