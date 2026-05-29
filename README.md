@@ -1,16 +1,85 @@
-# React + Vite
+# 🖋️ Blogify — Modern Blogging Platform Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Blogify is a stunning, high-performance, dark-themed frontend for a full-stack blogging platform. Built with **React**, **Vite**, **React Router**, **Tailwind CSS**, and **Context API**, it features a modern glassmorphism design system, responsive user interfaces, and mock data operations.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🌑 **Dark Theme by Default** — A premium, immersive color palette with vibrant background glowing orbs.
+- 🧪 **Glassmorphism UI** — Soft frosted backdrops, subtle card borders, and sleek transitions.
+- 📱 **Fully Responsive** — Beautiful, fluid experience tailored for desktop, tablet, and mobile browsers (with dynamic mobile drawer).
+- 🔍 **Interactive Search & Filter** — Instant filtering of posts by title, excerpt, or category.
+- 🔐 **Authentication State** — Simulated login, registration, and automatic demo account access powered by Context API.
+- ✍️ **Post & Comment Management** — Complete CRUD capability for posts (create, read, edit, delete), dynamic comment section, and like reactions.
+- 💀 **Skeletons & Transitions** — Built-in shimmering skeleton loading placeholders and clean micro-animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Framework:** React 19 + Vite 8
+- **Styling:** Tailwind CSS v4 (Vite Plugin)
+- **Routing:** React Router v7
+- **Icons:** Lucide React
+- **State Management:** React Context API
+
+---
+
+## 📂 File Structure
+
+```
+src/
+├── components/
+│   ├── Navbar.jsx          # Scroll-aware navigation bar & mobile drawer
+│   ├── Footer.jsx          # Multi-column footer with brand social links
+│   ├── BlogCard.jsx        # Grid & featured horizontal layouts with animations
+│   ├── CommentCard.jsx     # User comments with avatar and relative dates
+│   ├── ProtectedRoute.jsx  # Security barrier for author paths
+│   └── LoadingSpinner.jsx  # Custom dual-ring spinner & shimmer skeletons
+├── context/
+│   └── AppContext.jsx      # Global Auth & Blog state controls
+├── data/
+│   └── mockData.js         # Curated articles, users, and date helpers
+├── pages/
+│   ├── HomePage.jsx        # Landing hero, stats, search, & post feed
+│   ├── BlogDetailsPage.jsx # Article contents, interactions, & comments
+│   ├── LoginPage.jsx       # Email/password form + instant demo access
+│   ├── RegisterPage.jsx    # Signup form with inline validation
+│   ├── CreatePostPage.jsx  # Author compose console
+│   ├── EditPostPage.jsx    # Post correction controls (author-only)
+│   └── ProfilePage.jsx     # User overview, author statistics, & post list
+├── App.jsx                 # Routing and Provider tree shell
+└── index.css               # Design tokens, custom animations & utilities
+```
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the application locally on your machine:
+
+### 1. Install Dependencies
+```bash
+npm install
+```
+
+### 2. Launch Local Dev Server
+```bash
+npm run dev
+```
+Open **[http://localhost:5174](http://localhost:5174)** in your web browser to explore.
+
+### 3. Run Production Build
+```bash
+npm run build
+```
+
+---
+
+## 👥 Demo Credentials
+
+For quick testing without creating a new account:
+- **Email:** `alex@example.com`
+- **Password:** `password123`
+*Or simply click the **"Try Demo Account"** button on the Login page!*
